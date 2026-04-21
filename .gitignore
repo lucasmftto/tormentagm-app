@@ -1,0 +1,129 @@
+# ==============================================================
+# Flutter / Dart
+# ==============================================================
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# ==============================================================
+# Android
+# ==============================================================
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+
+# Signing — NEVER commit keystores or key properties
+**/android/key.properties
+**/android/**/*.keystore
+**/android/**/*.jks
+
+# ==============================================================
+# iOS / macOS
+# ==============================================================
+**/ios/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/Flutter/ephemeral/
+
+# CocoaPods
+**/ios/Pods/
+**/macos/Pods/
+**/ios/Podfile.lock
+**/macos/Podfile.lock
+
+# Xcode
+**/ios/*.xcworkspace
+**/macos/*.xcworkspace
+**/xcuserdata/
+**/*.xccheckout
+**/*.moved-away-*
+**/*.pbxuser
+**/*.mode1v3
+**/*.mode2v3
+**/*.perspectivev3
+**/DerivedData/
+**/*.hmap
+**/*.ipa
+**/*.xcarchive
+
+# ==============================================================
+# Environment & Secrets
+# ==============================================================
+.env
+.env.*
+!.env.example
+**/google-services.json
+**/GoogleService-Info.plist
+**/firebase_options.dart
+
+# ==============================================================
+# IDEs
+# ==============================================================
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code — mantém launch.json e tasks.json; oculta configurações pessoais
+.vscode/settings.json
+.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# ==============================================================
+# OS
+# ==============================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================================================
+# Misc
+# ==============================================================
+*.class
+*.log
+*.pyc
+*.swp
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Obfuscation / symbolication
+app.*.symbols
+app.*.map.json
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
